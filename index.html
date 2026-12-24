@@ -9,36 +9,30 @@
 <body>
   <div class="tabs-container">
     <div class="tabs-buttons">
-      <button type="button" class="tab-button active-btn">First Tab</button>
-      <button type="button" class="tab-button">Second Tab</button>
-      <button type="button" class="tab-button">Third Tab</button>
-      <button type="button" class="tab-button">Fourth Tab</button>
+      <button type="button" class="tab-button active" data-tab="first">First Tab</button>
+      <button type="button" class="tab-button" data-tab="second">Second Tab</button>
+      <button type="button" class="tab-button" data-tab="third">Third Tab</button>
+      <button type="button" class="tab-button" data-tab="fourth">Fourth Tab</button>
     </div>
-    <h3 class="tab-text1">Clicking each tab should hide the content of the other tab and show the content of clicked tab.
-      By default, enable the first tab.
-    </h3>
-    <div class="tab-content">
-      <div class="tab-pane active" id="first-tab">
-        <h3 class="tab-text1">First Tab content</h3>
+    <div class="tabs-contents">
+      <p class="tab-text">Clicking each tab should hide the content of the other tab and show the content of clicked tab.
+        By default, enable the first tab.
+      </p>
+      <div class="tab-content active" id="first">
+        <h3 class="tab-text">First Tab content</h3>
       </div>
-    </div>
-    <div class="tab-content">
-      <div class="tab-pane unactive" id="second-tab">
-        <h3 class="tab-text1">Second Tab content</h3>
+      <div class="tab-content" id="second">
+        <h3 class="tab-text">Second Tab content</h3>
       </div>
-    </div>
-    <div class="tab-content">
-      <div class="tab-pane unactive" id="third-tab">
-        <h3 class="tab-text1">Third Tab content</h3>
+      <div class="tab-content" id="third">
+          <h3 class="tab-text">Third Tab content</h3>
       </div>
-    </div>
-    <div class="tab-content">
-      <div class="tab-pane unactive" id="fourth-tab">
-        <h3 class="tab-text1">Fourth Tab content</h3>
+      <div class="tab-content" id="fourth">
+        <h3 class="tab-text">Fourth Tab content</h3>
       </div>
+      <p class="tab-text">Some dummy text beneath.</p>
     </div>
-    <h3 class="tab-text1">Some dummy text beneath.</h3>
   </div>
+  <script src="script.js"></script>
 </body>
-<script src="script.js"></script>
 </html>
