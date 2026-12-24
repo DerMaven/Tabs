@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tabs</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="tabs-container">
+    <div class="tabs-buttons">
+      <button type="button" class="tab-button active-btn">First Tab</button>
+      <button type="button" class="tab-button">Second Tab</button>
+      <button type="button" class="tab-button">Third Tab</button>
+      <button type="button" class="tab-button">Fourth Tab</button>
+    </div>
+    <h3 class="tab-text1">Clicking each tab should hide the content of the other tab and show the content of clicked tab.
+      By default, enable the first tab.
+    </h3>
+    <div class="tab-content">
+      <div class="tab-pane active" id="first-tab">
+        <h3 class="tab-text1">First Tab content</h3>
+      </div>
+    </div>
+    <div class="tab-content">
+      <div class="tab-pane unactive" id="second-tab">
+        <h3 class="tab-text1">Second Tab content</h3>
+      </div>
+    </div>
+    <div class="tab-content">
+      <div class="tab-pane unactive" id="third-tab">
+        <h3 class="tab-text1">Third Tab content</h3>
+      </div>
+    </div>
+    <div class="tab-content">
+      <div class="tab-pane unactive" id="fourth-tab">
+        <h3 class="tab-text1">Fourth Tab content</h3>
+      </div>
+    </div>
+    <h3 class="tab-text1">Some dummy text beneath.</h3>
+  </div>
+</body>
+<script src="script.js"></script>
+</html>
